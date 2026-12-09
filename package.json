@@ -1,0 +1,13 @@
+{
+  "name": "bgs-autonomous-production-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent production-control foundation for Blizzard Game Studio",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-foundation.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
