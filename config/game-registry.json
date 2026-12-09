@@ -1,0 +1,27 @@
+{
+  "registry_version": "1.0.0",
+  "studio": "Blizzard Game Studio",
+  "motto": "PLUS ULTRA",
+  "slogan": "Less talk. More play.",
+  "default_delivery": {
+    "first_runtime": "HTML5",
+    "browser": "Chrome Android",
+    "device_target": "Tecno Spark 40",
+    "android_package_after_browser_validation": true
+  },
+  "status_vocabulary": [
+    "PROPOSED",
+    "APPROVED",
+    "LOCKED",
+    "IMPLEMENTED",
+    "TESTED",
+    "VALIDATED",
+    "BLOCKED",
+    "DEFERRED"
+  ],
+  "projects": [],
+  "notes": [
+    "Project entries must be added only from verified BGS catalogue context.",
+    "Do not invent project IDs, approvals, build numbers, or repository URLs."
+  ]
+}
